@@ -123,7 +123,7 @@ This project helped improve skills in:
 
 ## Author
 
-Developed by Fatih YİĞİT
+Developed by RootCode Team
 
 ---
 
