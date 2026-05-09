@@ -119,7 +119,7 @@ This project helped improve skills in:
 - Analytics integration
 
 ---
-
+---
 
 ## Author
 
