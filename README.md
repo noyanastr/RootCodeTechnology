@@ -120,15 +120,10 @@ This project helped improve skills in:
 
 ---
 
-## Screenshots
-
-Add project screenshots here.
-
----
 
 ## Author
 
-Developed by RootCode Team
+Developed by Fatih YİĞİT
 
 ---
 
