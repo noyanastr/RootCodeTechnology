@@ -79,25 +79,7 @@ RootCode/
 
 ---
 
-## Installation
 
-Clone the repository:
-
-```bash
-git clone https://github.com/yourusername/rootcode.git
-```
-
-Open project folder:
-
-```bash
-cd rootcode
-```
-
-Run with Live Server or open:
-
-```bash
-index.html
-```
 
 ---
 
